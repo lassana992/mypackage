@@ -1,0 +1,16 @@
+Package: mypackage
+Title: My first R package
+Version: 0.0.0.9000
+Authors@R: 
+    person("Lassana", "Hena", , "henalassana93@gamil.com", role = c("aut", "cre"))
+Description: This packge provides a function to add two numbers.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Depends: 
+    R (>= 3.5)
+LazyData: true
